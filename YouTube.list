@@ -6,6 +6,18 @@ USER-AGENT,YouTube*
 DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,youtube.com
 DOMAIN,youtubei.googleapis.com
+DOMAIN,youtube.googleapis.com
+DOMAIN,youtubeembeddedplayer.googleapis.com
+DOMAIN,youtube-ui.l.google.com
+DOMAIN,yt3.ggpht.com
+DOMAIN,yt4.ggpht.com
+DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,ytimg.com
+DOMAIN-SUFFIX,youtube-nocookie.com
+DOMAIN-SUFFIX,youtubeeducation.com
+DOMAIN-SUFFIX,youtubekids.com
+DOMAIN-SUFFIX,youtubemusic.com
+DOMAIN-SUFFIX,youtube
 
 # YT-Music, An unofficial but fancy client of YouTube Music for Mac
 PROCESS-NAME,YT Music
