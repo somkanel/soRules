@@ -12,9 +12,12 @@ DOMAIN,youtube-ui.l.google.com
 DOMAIN,yt3.ggpht.com
 DOMAIN,yt4.ggpht.com
 DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,ytimg.com
+DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtubeeducation.com
+DOMAIN-SUFFIX,youtubegaming.com
 DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,youtubemusic.com
 DOMAIN-SUFFIX,youtube

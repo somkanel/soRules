@@ -49,8 +49,6 @@
 # - Twitch
 # - ViuTV
 # - WeTV
-# - YouTube
-# - YouTube Music
 # - SHOWTIME
 #########################################
 DOMAIN,4gtvfreepcvod-cds.cdn.hinet.net
@@ -106,8 +104,6 @@ DOMAIN,api.viu.now.com
 DOMAIN,d1k2us671qcoau.cloudfront.net
 DOMAIN,d2anahhhmp1ffz.cloudfront.net
 DOMAIN,dfp6rglgjqszk.cloudfront.net
-DOMAIN,youtubei.googleapis.com
-DOMAIN,youtube.googleapis.com
 DOMAIN-SUFFIX,4gtv.tv
 DOMAIN-SUFFIX,abema.io
 DOMAIN-SUFFIX,abema.tv
@@ -271,13 +267,6 @@ DOMAIN-SUFFIX,viu.now.com
 DOMAIN-SUFFIX,viu.tv
 DOMAIN-SUFFIX,wetv.vip
 DOMAIN-SUFFIX,wetvinfo.com
-DOMAIN-SUFFIX,googlevideo.com
-DOMAIN-SUFFIX,youtube.com
-DOMAIN-SUFFIX,withyoutube.com
-DOMAIN-SUFFIX,youtubeeducation.com
-DOMAIN-SUFFIX,youtubegaming.com
-DOMAIN-SUFFIX,youtubekids.com
-DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,sho.com
 DOMAIN-SUFFIX,showtime.com
 DOMAIN-KEYWORD,abematv.akamaized.net

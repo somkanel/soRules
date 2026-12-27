@@ -25,7 +25,6 @@ eep.io
 .dweb.eu.org
 .permaweb.eu.org
 genesis-cdn.ff.com
-.gcr.io
 .gcr.si
 cdn.registerdisney.go.com
 .gw3.io
@@ -280,7 +279,6 @@ media.mstdn.io
 .mycdn.me
 o.n1mp.org
 images-assets.nasa.gov
-.nel.goog
 image.nmb.best
 nodei.co
 registry.npmjs.cf
@@ -429,7 +427,6 @@ storageapi2.fleek.one
 .ftcdn.net
 assets.gcore.pro
 media.gettr.com
-.ggpht.com
 cdns.gigya.com
 i.giphy.com
 media.giphy.com
@@ -577,7 +574,6 @@ yep.video.yahoo.com
 assets.video.yahoo.net
 staticw2.yotpo.com
 cdn-yotpo-images-production.yotpo.com
-.ytimg.com
 .9cache.com
 res.abc.net.au
 .glass.adidas.com
@@ -667,11 +663,6 @@ raw.github.com
 .glbimg.com
 cdn.glitch.com
 s3.go2778.com
-proxy.golang.org
-maven.google.com
-static.corp.google.com
-.usercontent.google.com
-safebrowsing.google.com
 repo.gradle.org
 plugins-artifacts.gradle.org
 i.guim.co.uk
@@ -881,7 +872,6 @@ cdn.adguard.com
 static.adguard.com
 .amaicdn.com
 .images.androeed.ru
-connectivitycheck.android.com
 .net.anydesk.com
 cdn.apkmonk.com
 static.apkpure.com
@@ -967,8 +957,6 @@ images.g2crowd.com
 .githack.com
 ocsp.godaddy.com
 rsi.grafana.com
-fonts.gstatic.com
-connectivitycheck.gstatic.com
 assets.gumroad.com
 public-files.gumroad.com
 i.hamreus.com
@@ -1134,7 +1122,6 @@ i.xozilla.xxx
 .yarnpkg.com
 .yelpcdn.com
 cdne-pics.youjizz.com
-img.youtube.com
 web-assets.zendesk.com
 .ziglang.org
 pic.ziyuan.wang
@@ -1169,8 +1156,6 @@ img.badgesize.io
 static.bitfinex.com
 assets.bitstamp.net
 sandpack-cdn-staging.blazingly.io
-.blogblog.com
-.bp.blogspot.com
 assets.bravenet.com
 .bytedapm.com
 assets.byteplus.com
@@ -1216,7 +1201,6 @@ images.fandango.com
 .favicone.com
 s3.filebase.com
 upload.filebase.com
-cdn.firebase.com
 media.flaticon.com
 cdn-uicons.flaticon.com
 cdn-share-sprites.flaticon.com
@@ -1598,7 +1582,6 @@ assets.zerohedge.com
 .zohostatic.eu
 static.adguardvpn.com
 creativajs.altervista.org
-.ampproject.org
 .anpoimages.com
 .ipfs.eth.aragon.network
 packages.argotunnel.com
@@ -1666,14 +1649,6 @@ widget.freshworks.com
 euc-widget.freshworks.com
 ocsp.globalsign.com
 ocsp2.globalsign.com
-ajax.googleapis.com
-chart.googleapis.com
-fonts.googleapis.com
-.storage.googleapis.com
-.firestore.googleapis.com
-safebrowsing.googleapis.com
-.firebasestorage.googleapis.com
-.content-storage-upload.googleapis.com
 badges.greenkeeper.io
 cdn.hackernoon.com
 disco.headliner.link
@@ -1811,7 +1786,6 @@ live.fanmingming.com
 static.fasthosts.co.uk
 ohttp-relay1.fastly-edge.com
 google-ohttp-relay-safebrowsing.fastly-edge.com
-.firebaseapp.com
 .fontawesome.com
 static.foxbusiness.com
 stories.freepiklabs.com
@@ -2017,7 +1991,6 @@ blacklist.tampermonkey.net
 cdn1.unrealengine.com
 cdn2.unrealengine.com
 cdn3.unrealengine.com
-.usercontent.goog
 typescript.visualstudio.com
 .vscode-unpkg.net
 .vusercontent.net
@@ -2156,7 +2129,6 @@ static2.sharepointonline.com
 .envatousercontent.com
 .framerusercontent.com
 .githubusercontent.com
-.googleusercontent.com
 .misskeyusercontent.jp
 navismithapis-cdn.com
 assets.positional-bucket.com
